@@ -1,0 +1,131 @@
+﻿@page "/login"
+@inject HttpClient Http
+@using UserManagementweb.Models
+
+<div class="login-container">
+
+    <div class="login-card shadow-lg">
+
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">Welcome Back</h2>
+            <p class="text-muted">
+                Login to continue
+            </p>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">
+                Email
+            </label>
+
+            <input type="email"
+                   class="form-control custom-input"
+                   placeholder="Enter your email"
+                   @bind="Email" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold">
+                Password
+            </label>
+
+            <input type="password"
+                   class="form-control custom-input"
+                   placeholder="Enter your password"
+                   @bind="Password" />
+        </div>
+
+        <div class="d-grid mb-3">
+            <button class="btn btn-primary login-btn"
+                    @onclick="LoginUser">
+                Login
+            </button>
+        </div>
+
+        <div class="text-center mb-3">
+            <a href="/forgotpassword"
+               class="forgot-link">
+                Forgot Password?
+            </a>
+        </div>
+
+        <hr />
+
+        <div class="text-center">
+
+            <p class="text-muted mb-2">
+                Don't have an account?
+            </p>
+
+            <a href="/signup"
+               class="btn btn-success signup-btn">
+                Create Account
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+    body {
+        background: linear-gradient(to right, #4facfe, #00f2fe);
+    }
+
+    .login-container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login-card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .custom-input {
+        height: 50px;
+        border-radius: 10px;
+    }
+
+    .login-btn {
+        height: 50px;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .signup-btn {
+        border-radius: 10px;
+        padding: 10px 20px;
+        font-weight: 600;
+    }
+
+    .forgot-link {
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+</style>
+
+@code {
+
+    string Email = string.Empty;
+
+    string Password = string.Empty;
+
+    void LoginUser()
+    {
+        // API call later
+    }
+}

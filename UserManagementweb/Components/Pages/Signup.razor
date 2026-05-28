@@ -1,0 +1,173 @@
+﻿@page "/signup"
+@using UserManagementweb.Models
+
+<div class="signup-container">
+
+    <div class="signup-card shadow-lg">
+
+        <div class="text-center mb-4">
+
+            <h2 class="fw-bold">
+                Create Account
+            </h2>
+
+            <p class="text-muted">
+                Register to continue
+            </p>
+
+        </div>
+
+        <!--First Name -->
+
+        <div class="mb-3">
+
+            <label class="form-label fw-semibold">
+                First Name
+            </label>
+
+            <input class="form-control custom-input"
+                   placeholder="Enter your first name"
+                   @bind="newUser.FirstName" />
+
+        </div>
+
+        <!--Last Name -->
+
+        <div class="mb-3">
+
+            <label class="form-label fw-semibold">
+                Last Name
+            </label>
+
+            <input class="form-control custom-input"
+                   placeholder="Enter your last name"
+                   @bind="newUser.LastName" />
+
+        </div>
+
+        <!-- Email -->
+
+        <div class="mb-3">
+
+            <label class="form-label fw-semibold">
+                Email
+            </label>
+
+            <input type="email"
+                   class="form-control custom-input"
+                   placeholder="Enter your email"
+                   @bind="newUser.Email" />
+
+        </div>
+
+        <!-- Password -->
+
+        <div class="mb-3">
+
+            <label class="form-label fw-semibold">
+                Password
+            </label>
+
+            <input type="password"
+                   class="form-control custom-input"
+                   placeholder="Enter your password"
+                   @bind="newUser.Password" />
+
+        </div>
+
+        <!-- Confirm Password -->
+
+        <div class="mb-4">
+
+            <label class="form-label fw-semibold">
+                Confirm Password
+            </label>
+
+            <input type="password"
+                   class="form-control custom-input"
+                   placeholder="Confirm password"
+                   @bind="newUser.ConfirmPassword" />
+
+        </div>
+
+        <!-- Button -->
+
+        <div class="d-grid">
+
+            <button class="btn btn-success signup-btn"
+                    @onclick="SignupUser">
+
+                Create Account
+
+            </button>
+
+        </div>
+
+        <!-- Login Link -->
+
+        <div class="text-center mt-4">
+
+            <p class="text-muted">
+
+                Already have an account?
+
+            </p>
+
+            <a href="/login"
+               class="btn btn-outline-primary">
+
+                Login
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+<style>
+
+    body {
+        background: linear-gradient(to right, #667eea, #764ba2);
+    }
+
+    .signup-container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .signup-card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .custom-input {
+        height: 50px;
+        border-radius: 10px;
+    }
+
+    .signup-btn {
+        height: 50px;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+</style>
+
+@code {
+
+    User newUser = new User();
+
+    void SignupUser()
+    {
+
+    }
+
+}

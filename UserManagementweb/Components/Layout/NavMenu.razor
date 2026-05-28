@@ -1,0 +1,103 @@
+﻿<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">User Management</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div onclick="document.querySelector('.navbar-toggler').click()">       @* class="nav-scrollable" enables scrolling*@
+    <div class="top-row ps-3 navbar navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="">
+                User Management
+            </a>
+        </div>
+    </div>
+
+    <input type="checkbox"
+           title="Navigation menu"
+           class="navbar-toggler" />
+
+    <div onclick="document.querySelector('.navbar-toggler').click()">  @* class="nav-scrollable" enables scrolling*@
+
+        <nav class="flex-column">
+
+            <!-- Home -->
+
+            <div class="nav-item px-3">
+                <NavLink class="nav-link"
+                         href=""
+                         Match="NavLinkMatch.All">
+
+                    <span class="bi bi-house-door-fill"
+                          aria-hidden="true"></span>
+
+                    Home
+
+                </NavLink>
+            </div>
+
+            <!-- Counter -->
+
+@*             <div class="nav-item px-3">
+                <NavLink class="nav-link"
+                         href="counter">
+
+                    <span class="bi bi-plus-square-fill"
+                          aria-hidden="true"></span>
+
+                    Counter
+
+                </NavLink>
+            </div> *@
+
+            <!-- Weather -->
+
+@*             <div class="nav-item px-3">
+                <NavLink class="nav-link"
+                         href="weather">
+
+                    <span class="bi bi-cloud-sun-fill"
+                          aria-hidden="true"></span>
+
+                    Weather
+
+                </NavLink>
+            </div> *@
+
+            <hr />
+
+            <!-- Login -->
+
+            <div class="nav-item px-3">
+                <NavLink class="nav-link"
+                         href="login">
+
+                    <span class="bi bi-box-arrow-in-right"
+                          aria-hidden="true"></span>
+
+                    Login
+
+                </NavLink>
+            </div>
+
+            <!-- Signup -->
+
+            <div class="nav-item px-3">
+                <NavLink class="nav-link"
+                         href="signup">
+
+                    <span class="bi bi-person-plus-fill"
+                          aria-hidden="true"></span>
+
+                    Sign Up
+
+                </NavLink>
+            </div>
+
+        </nav>
+
+    </div>
+</div>
+
